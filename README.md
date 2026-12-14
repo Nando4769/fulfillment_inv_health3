@@ -85,7 +85,7 @@ The Tableau Public dashboard (`Fulfillment Center Inventory Health & Stockout Tr
 3. **SKU Triage Action Queue (Bottom Row):** Full-width exception table sorted by daily revenue impact within each urgency tier, listing SKU ID, Category, Supplier Name, Root Cause, Recommended Action, Physical On-Hand, True DOS, Quoted Lead Time, and Daily Revenue at Risk.
 4. **Interactive Click-Filtering:** Clicking any category bar or root-cause segment dynamically filters the top KPI cards and drills the bottom SKU Action Queue down to the exact items requiring buyer or inventory-control intervention.
 
-![Dashboard Preview](assets/dashboard_preview.png)
+![Dashboard Preview](Executive Inventory Health and Stockout Triage.png)
 
 ---
 
